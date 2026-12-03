@@ -42,5 +42,6 @@ La identidad visual está fundamentada en cinco tonos con contraste equilibrado 
 
 ## 🚀 Proyectos Insignia Destacados
 
+- **[AutoFlow ERP](https://ibrag1.github.io/AutoFlow-ERP)** ([Repositorio](https://github.com/IbraG1/AutoFlow-ERP)) — Simulador interactivo de automatización empresarial basado en n8n + Agentes IA (LLM), extracción estructurada en JSON y generación de sentencias SQL para ERP PostgreSQL.
 - **[WoW Churn Prediction](https://ibrag1.github.io/wow-churn-prediction/)** — Modelo predictivo para la deserción de jugadores en World of Warcraft con Machine Learning supervisado y telemetría de sesiones.
 - **[Project Deco House](https://ibrag1.github.io/project-deco-house/)** — Aplicación web interactiva para diseño de interiores, espacios y curaduría arquitectónica contemporánea.
